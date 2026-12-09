@@ -1,0 +1,63 @@
+$ ls -la ~
+total 148
+drwx------ 18 kali kali  4096 Dec  9 05:55 .
+drwxr-xr-x  3 root root  4096 Oct  9 13:41 ..
+-rw-r--r--  1 kali kali   220 Oct  9 13:41 .bash_logout
+-rw-r--r--  1 kali kali  5578 Oct  9 13:41 .bashrc
+-rw-r--r--  1 kali kali  3526 Oct  9 13:41 .bashrc.original
+drwxrwxr-x  8 kali kali  4096 Dec  9 05:47 .cache
+drwxr-xr-x 14 kali kali  4096 Dec  9 05:47 .config
+drwxr-xr-x  2 kali kali  4096 Dec  8 11:24 Desktop
+drwxrwxr-x  9 kali kali  4096 Dec  9 05:56 DeveloperPortfolio
+-rw-r--r--  1 kali kali    35 Dec  8 11:24 .dmrc
+drwxr-xr-x  2 kali kali  4096 Dec  8 11:24 Documents
+drwxr-xr-x  2 kali kali  4096 Dec  8 11:24 Downloads
+-rw-r--r--  1 kali kali 11759 Oct  9 13:41 .face
+lrwxrwxrwx  1 kali root     5 Oct  9 13:41 .face.icon -> .face
+drwx------  3 kali kali  4096 Dec  8 11:24 .gnupg
+-rw-------  1 kali kali     0 Dec  8 11:24 .ICEauthority
+drwxr-xr-x  3 kali kali  4096 Oct  9 13:41 .java
+drwxr-xr-x  5 kali kali  4096 Dec  8 11:24 .local
+drwxr-xr-x  2 kali kali  4096 Dec  8 11:24 Music
+drwxr-xr-x  2 kali kali  4096 Dec  9 05:32 Pictures
+-rw-r--r--  1 kali kali   807 Oct  9 13:41 .profile
+drwxr-xr-x  2 kali kali  4096 Dec  8 11:24 Projects
+drwxr-xr-x  2 kali kali  4096 Dec  8 11:24 Public
+drwx------  3 kali kali  4096 Dec  8 11:24 .ssh
+-rw-r--r--  1 kali kali     0 Dec  9 05:55 .sudo_as_admin_successful
+drwxr-xr-x  2 kali kali  4096 Dec  8 11:24 Templates
+drwxr-xr-x  2 kali kali  4096 Dec  8 11:24 Videos
+-rw-------  1 kali kali    49 Dec  9 05:32 .Xauthority
+-rw-------  1 kali kali  5191 Dec  9 05:57 .xsession-errors
+-rw-------  1 kali kali  7148 Dec  8 11:24 .xsession-errors.old
+-rw-r--r--  1 kali kali   336 Oct  9 13:41 .zprofile
+-rw-------  1 kali kali   244 Dec  9 05:53 .zsh_history
+-rw-r--r--  1 kali kali 10882 Oct  9 13:41 .zshrc
+
+$ ps aux | head -10
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.7  26520 16044 ?        Ss   05:35   0:02 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    05:35   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    05:35   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   05:35   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   05:35   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   05:35   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   05:35   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   05:35   0:00 [kworker/R-netns]
+root          12  0.0  0.0      0     0 ?        I    05:35   0:00 [kworker/u128:0-ipv6_addrconf]
+
+$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+udev            938M     0  938M   0% /dev
+tmpfs           196M  1.3M  195M   1% /run
+/dev/sda1        79G   17G   58G  22% /
+tmpfs           980M  4.0K  980M   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           980M  1.9M  978M   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           196M  112K  196M   1% /run/user/1000
+
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       878Mi       310Mi        16Mi       1.0Gi       1.1Gi
+Swap:          953Mi       103Mi       850Mi
