@@ -1,0 +1,14 @@
+System Information Report
+Name: SHRISTI | Roll No.: Withheld in public copy | Date: 2026-12-09
+
+CPU: 13th Gen Intel(R) Core(TM) i3-1305U
+Cores: 4
+Memory: Total: 1.9Gi, Used: 797Mi
+
+Top 3 processes by CPU usage:
+    PID COMMAND         %CPU
+  35889 ps               266
+  35871 bash            23.3
+    958 Xorg             1.6
+
+Report generated successfully.
