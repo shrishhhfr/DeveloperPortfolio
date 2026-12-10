@@ -17,3 +17,9 @@ A portfolio of coursework and projects covering Linux system documentation, shel
 ## Screenshot
 
 ![Backup script success](Screenshots/backup_demo.png)
+
+## Profile screenshots
+
+![GitHub profile](Screenshots/github_profile.png)
+
+![LinkedIn profile](Screenshots/linkedin_profile.png)
